@@ -7,14 +7,13 @@ import ServicesSection from "@/components/sections/services";
 import ProcessSection from "@/components/sections/process";
 import GallerySection from "@/components/sections/gallery";
 import ContactSection from "@/components/sections/contact";
+import FloatingContacts from "@/components/ui/floating-contacts";
 
 export default function Home() {
-  // Structured data for Local Business
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "FurnitureStore",
     "name": "R.C. Patel Furniture",
-    "image": "https://furniture.rcpatel.online/images/hero-bg.jpg",
     "description": "Premium custom furniture brand from Mumbai, India, run by RC Patel Interior studio. Handcrafted bespoke furniture.",
     "telephone": "+918976637493",
     "email": "crpmumbai15@gmail.com",
@@ -39,14 +38,10 @@ export default function Home() {
         <title>R.C. Patel Furniture | Custom Handcrafted Furniture in Mumbai</title>
         <meta name="description" content="Premium custom furniture Mumbai. Handcrafted bespoke furniture maker in Mumbai. Wardrobes, sofas, dining tables, modular kitchens by R.C. Patel Interior." />
         <meta name="keywords" content="custom furniture Mumbai, handcrafted furniture Mumbai, bespoke furniture maker Mumbai, luxury furniture Mumbai, modular kitchens Mumbai, wooden wardrobes" />
-        
-        {/* Open Graph Tags */}
         <meta property="og:title" content="R.C. Patel Furniture | Custom Handcrafted Furniture in Mumbai" />
         <meta property="og:description" content="Premium custom furniture Mumbai. Handcrafted bespoke furniture maker in Mumbai." />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://furniture.rcpatel.online" />
-        <meta property="og:image" content="https://furniture.rcpatel.online/images/hero-bg.jpg" />
-        
         <script type="application/ld+json">
           {JSON.stringify(structuredData)}
         </script>
@@ -64,6 +59,7 @@ export default function Home() {
       </main>
 
       <Footer />
+      <FloatingContacts />
     </div>
   );
 }
