@@ -50,21 +50,32 @@ function CSS3DLogo() {
           style={{ transformStyle: "preserve-3d" }}
           className="w-72 h-72 md:w-80 md:h-80 relative"
         >
-          <img
-            src={rcLogoPath}
-            alt="R.C. Patel Furniture - Gold R Logo"
-            width={320}
-            height={320}
-            className="w-full h-full object-contain"
-            style={{
-              filter: "contrast(1.4) brightness(1.05) saturate(1.3) drop-shadow(0 4px 30px rgba(200,146,26,0.7))",
-              mixBlendMode: "multiply",
-            }}
-          />
           <div
-            className="absolute inset-0 pointer-events-none"
+            className="w-full h-full relative overflow-hidden"
+            style={{ borderRadius: "50%" }}
+          >
+            <img
+              src={rcLogoPath}
+              alt="R.C. Patel Furniture - Gold R Logo"
+              width={320}
+              height={320}
+              className="w-full h-full object-cover"
+              style={{
+                filter: "contrast(1.2) saturate(1.2) drop-shadow(0 0 20px rgba(200,146,26,0.5))",
+                transform: "scale(1.08)",
+              }}
+            />
+            <div
+              className="absolute inset-0 pointer-events-none"
+              style={{
+                background: "radial-gradient(circle at 50% 50%, transparent 40%, rgba(61,36,16,0.85) 80%, rgba(61,36,16,1) 100%)",
+              }}
+            />
+          </div>
+          <div
+            className="absolute inset-0 rounded-full pointer-events-none"
             style={{
-              background: "radial-gradient(ellipse at 50% 50%, transparent 50%, hsl(25 30% 25%) 80%)",
+              boxShadow: "0 0 60px 20px rgba(200,146,26,0.15), inset 0 0 30px rgba(200,146,26,0.08)",
             }}
           />
         </motion.div>
@@ -72,10 +83,10 @@ function CSS3DLogo() {
           className="absolute -bottom-6 left-1/2 w-56 h-6 rounded-full"
           style={{
             x: "-50%",
-            background: "radial-gradient(ellipse at center, rgba(0,0,0,0.5) 0%, transparent 70%)",
-            filter: "blur(6px)",
+            background: "radial-gradient(ellipse at center, rgba(0,0,0,0.4) 0%, transparent 70%)",
+            filter: "blur(8px)",
           }}
-          animate={{ scaleX: [1, 0.9, 1] }}
+          animate={{ scaleX: [1, 0.88, 1] }}
           transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
         />
       </motion.div>
