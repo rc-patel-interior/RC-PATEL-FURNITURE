@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 
 const CRAFTSMAN_IMAGE =
-  "https://images.unsplash.com/photo-1601490741791-8b35fa5b1b37?w=900&h=1100&fit=crop&auto=format&q=85";
+  "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=900&h=1100&fit=crop&auto=format&q=85";
 
 export default function AboutSection() {
   return (
