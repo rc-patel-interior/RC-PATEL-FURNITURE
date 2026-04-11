@@ -1,6 +1,6 @@
 {
   "buildCommand": "cd ../.. && pnpm install && pnpm --filter @workspace/rc-patel-furniture run build",
-  "outputDirectory": "dist",
+  "outputDirectory": "artifacts/rc-patel-furniture/dist",
   "framework": null,
   "env": {
     "BASE_PATH": "/",
